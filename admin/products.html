@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+
+    <!-- css file link  -->
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/all.css" />
+  </head>
+  <body>
+    <!-- header start  -->
+    <header class="header">
+      <a href="#" class="logo">dashboard </a>
+
+      <nav class="navbar">
+        <a href="admin.html">categories</a>
+        <a href="products.html" class="active">products</a>
+        <a href="">users</a>
+        <a href="">orders</a>
+      </nav>
+
+      <div class="icons">
+        <div class="fas fa-bars" id="bars"></div>
+        <div class="fas fa-user" id="user"></div>
+      </div>
+    </header>
+    <!-- header end  -->
+    <section class="registration">
+      <form action="">
+        <h4>insert products details</h4>
+        <div class="box_container">
+          <div class="col">
+            <div class="flex">
+              <label>product name</label>
+              <input type="text" placeholder="product name" />
+            </div>
+            <div class="flex">
+              <label>product price</label>
+              <input type="number" placeholder="product price" />
+            </div>
+          </div>
+          <div class="col">
+            <div class="flex">
+              <label>categories</label>
+              <select>
+                <option>shoes</option>
+                <option>shoes</option>
+                <option>shoes</option>
+                <option>shoes</option>
+                <option>shoes</option>
+              </select>
+            </div>
+          </div>
+          <div class="col">
+            <div class="flex">
+              <label>product keyword</label>
+              <textarea cols="30" rows="2"></textarea>
+            </div>
+          </div>
+          <div class="col">
+            <div class="flex">
+              <label>product description</label>
+              <textarea cols="30" rows="2"></textarea>
+            </div>
+          </div>
+          <div class="col">
+            <div class="flex">
+              <label>image1</label>
+              <input type="file" />
+            </div>
+            <div class="flex">
+              <label>image2</label>
+              <input type="file" />
+            </div>
+          </div>
+          <div class="col">
+            <div class="flex">
+              <label>image3</label>
+              <input type="file" />
+            </div>
+          </div>
+
+          <div class="col">
+            <a href="" class="pro_btn"> insert Data</a>
+          </div>
+        </div>
+      </form>
+    </section>
+    <!-- js file link  -->
+    <script src="../js/main.js"></script>
+  </body>
+</html>
